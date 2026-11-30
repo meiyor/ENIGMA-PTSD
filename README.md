@@ -246,4 +246,8 @@ For testing the quality of your code please follow the bash commands here as a s
 
 Customize your **toml** file following the rules [here](https://github.com/meiyor/ENIGMA-PTSD/blob/main/preprocessing/pyproject.toml) and be sure to obtain a minimum grade of **8** out of 10 for your static code evaluation per folder.
 
+**License**
 
+**NeuroConstellations ENIGMA-PTSD** is a proprietary software. All rights reserved.
+
+Commercial licensing, paid evaluations, and research collaborations are available through direct agreement with the copyright holder.
